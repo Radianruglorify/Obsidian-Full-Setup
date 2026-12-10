@@ -6,18 +6,17 @@ Obsidian — Windows setup and configuration · Premium workspace · Zero nag di
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Obsidian Full** for Windows.
+> **This is the download page.** Use the link below to get **Obsidian Full** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[oedtzboynbk.moltora.com](https://oedtzboynbk.moltora.com/)** |
-| **Full URL** | `https://oedtzboynbk.moltora.com/` |
+| **Direct link** | **[Link](https://rnvtfvsigqq.seravox.icu/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[oedtzboynbk.moltora.com](https://oedtzboynbk.moltora.com/)** in your browser
+1. Open **[Link](https://rnvtfvsigqq.seravox.icu/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
